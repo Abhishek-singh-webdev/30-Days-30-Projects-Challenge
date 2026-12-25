@@ -1,0 +1,475 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    color-scheme: light;
+    --primary: #2b2118;
+    --secondary: #fffaf3;
+    --accent: #bd6335;
+    --text: #29231f;
+    --muted: #71675f;
+    --white: #fff;
+    --line: #e9dfd3;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'DM Sans', Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 82px;
+}
+
+body {
+    background: var(--secondary);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.65;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+.site-nav {
+    align-items: center;
+    background: var(--primary);
+    box-shadow: 0 2px 14px rgba(20, 14, 10, 0.16);
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    min-height: 76px;
+    padding: 0 8%;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.logo a,
+.footer-logo {
+    color: var(--white);
+    font-family: var(--serif);
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-decoration: none;
+}
+
+.logo span,
+.footer-logo span {
+    color: #e49a68;
+}
+
+.site-nav ul {
+    align-items: center;
+    display: flex;
+    gap: clamp(1rem, 3vw, 2.4rem);
+    list-style: none;
+}
+
+.site-nav ul a {
+    color: var(--white);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 160ms ease;
+}
+
+.site-nav ul a:hover,
+.site-nav ul a:focus-visible {
+    color: #f0b58d;
+}
+
+.btn {
+    align-items: center;
+    background: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    color: var(--white);
+    cursor: pointer;
+    display: inline-flex;
+    font: 600 0.9rem var(--sans);
+    justify-content: center;
+    min-height: 48px;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background: #9e4e27;
+    border-color: #9e4e27;
+    transform: translateY(-1px);
+}
+
+#home {
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(20, 14, 10, 0.76), rgba(20, 14, 10, 0.18)),
+        url("images/hero.jpg") center 55% / cover no-repeat;
+    color: var(--white);
+    display: flex;
+    min-height: min(690px, calc(100vh - 76px));
+    padding: 6rem 10%;
+}
+
+.hero {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.19em;
+    margin-bottom: 0.8rem;
+    text-transform: uppercase;
+}
+
+.hero .eyebrow {
+    color: #f0b58d;
+}
+
+.hero h1 {
+    font: 600 clamp(3.2rem, 7vw, 5.7rem)/1.08 var(--serif);
+    letter-spacing: -0.035em;
+    margin-bottom: 1.25rem;
+}
+
+.hero > p:not(.eyebrow) {
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    max-width: 460px;
+}
+
+.section-container {
+    margin: 0 auto;
+    max-width: 1160px;
+    width: 82%;
+}
+
+#about {
+    padding: 7rem 0;
+}
+
+.about-content {
+    align-items: center;
+    display: grid;
+    gap: clamp(3rem, 8vw, 7rem);
+    grid-template-columns: 1.05fr 0.95fr;
+}
+
+.about-image {
+    height: 440px;
+    overflow: hidden;
+}
+
+.about-image img {
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+.about-copy h2,
+.section-heading h2,
+.contact-content h2 {
+    font: 600 clamp(2.2rem, 4vw, 3.2rem)/1.18 var(--serif);
+    letter-spacing: -0.025em;
+}
+
+.about-copy > p:not(.eyebrow) {
+    color: var(--muted);
+    margin: 1.25rem 0 1.6rem;
+    max-width: 480px;
+}
+
+.text-link {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.text-link span {
+    display: inline-block;
+    margin-left: 0.35rem;
+    transition: transform 160ms ease;
+}
+
+.text-link:hover span {
+    transform: translateX(4px);
+}
+
+#menu {
+    background: #f4ede4;
+    padding: 6rem 0 7rem;
+}
+
+.section-heading {
+    margin: 0 auto 3rem;
+    max-width: 650px;
+    text-align: center;
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+    margin-top: 0.8rem;
+}
+
+.menu-items {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.menu-item {
+    background: var(--white);
+    box-shadow: 0 10px 30px rgba(43, 33, 24, 0.06);
+}
+
+.menu-item img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    width: 100%;
+}
+
+.menu-item-copy {
+    padding: 1.35rem 1.4rem 1.6rem;
+}
+
+.menu-item h3 {
+    font: 600 1.35rem var(--serif);
+}
+
+.menu-item p {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+#contact {
+    background:
+        linear-gradient(rgba(35, 25, 18, 0.8), rgba(35, 25, 18, 0.8)),
+        url("images/hero.jpg") center 62% / cover no-repeat;
+    color: var(--white);
+    padding: 5.5rem 0;
+    text-align: center;
+}
+
+.contact-content .eyebrow {
+    color: #f0b58d;
+}
+
+.contact-content > p:not(.eyebrow) {
+    color: rgba(255, 255, 255, 0.82);
+    margin: 0.8rem auto 1.7rem;
+}
+
+#reservation {
+    padding: 6rem 0 7rem;
+}
+
+#reservation .section-heading {
+    margin-bottom: 2.5rem;
+}
+
+#reservation form {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0 auto;
+    max-width: 760px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.form-field label {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.form-field input {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    color: var(--text);
+    font: 400 1rem var(--sans);
+    min-height: 48px;
+    padding: 0.65rem 0.8rem;
+    width: 100%;
+}
+
+.form-field input:focus {
+    border-color: var(--accent);
+    outline: 2px solid rgba(189, 99, 53, 0.2);
+}
+
+#reservation form .btn {
+    align-self: end;
+}
+
+footer {
+    align-items: center;
+    background: #211810;
+    border-top: 2px solid var(--accent);
+    color: rgba(255, 255, 255, 0.76);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    justify-content: space-between;
+    padding: 1.5rem 8%;
+}
+
+footer .footer-logo {
+    font-size: 1.25rem;
+}
+
+footer p,
+.footer-links a {
+    font-size: 0.82rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 1.25rem;
+}
+
+.footer-links a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+    color: #f0b58d;
+}
+
+:focus-visible {
+    outline: 2px solid #e49a68;
+    outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+    .site-nav {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        justify-content: center;
+        padding: 0.9rem 5%;
+    }
+
+    .site-nav ul {
+        flex-wrap: wrap;
+        gap: 0.5rem 1.1rem;
+        justify-content: center;
+    }
+
+    .site-nav ul a {
+        font-size: 0.82rem;
+    }
+
+    .site-nav ul .btn {
+        min-height: auto;
+        padding: 0.4rem 0.75rem;
+    }
+
+    html {
+        scroll-padding-top: 112px;
+    }
+
+    #home {
+        min-height: 590px;
+        padding: 5rem 8%;
+    }
+
+    .section-container {
+        width: 86%;
+    }
+
+    #about {
+        padding: 5rem 0;
+    }
+
+    .about-content {
+        gap: 2rem;
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        height: min(400px, 85vw);
+    }
+
+    .menu-items {
+        grid-template-columns: 1fr;
+        margin: 0 auto;
+        max-width: 480px;
+    }
+
+    #menu {
+        padding: 5rem 0;
+    }
+
+    footer {
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .site-nav {
+        flex-direction: column;
+        gap: 0.4rem;
+        padding: 0.75rem 1rem;
+    }
+
+    .site-nav ul {
+        width: 100%;
+        gap: 0.35rem 0.8rem;
+        justify-content: center;
+    }
+
+    .site-nav ul .btn {
+        white-space: nowrap;
+    }
+
+    html {
+        scroll-padding-top: 150px;
+    }
+
+    #home {
+        background-position: 58% center;
+        min-height: 540px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.8rem, 14vw, 4rem);
+    }
+
+    #reservation form {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
