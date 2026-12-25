@@ -138,8 +138,8 @@ I am building one project every day for 30 days, starting with HTML, CSS and Jav
 
 - [x] Day 01 - Personal Profile Card
 - [x] Day 02 - Login & Signup Page
-- [ ] Day 03 - Restaurant Landing Page
-- [ ] Day 04 - Pricing Table
+- [x] Day 03 - Restaurant Landing Page
+- [x] Day 04 - Pricing Table
 - [ ] Day 05 - Personal Portfolio Website
 - [ ] Day 06 - E-commerce Product Page
 - [ ] Day 07 - Calculator
